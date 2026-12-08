@@ -24,8 +24,10 @@ public class DigitSum {
         // TODO: complete
         String s = String.valueOf(n).replace("-", "");
         int sum = 0;
-        for (int i = 0; i < s.length(); i++) {
+        int i = 0;
+        while (i < s.length()) {
             sum += Integer.parseInt(String.valueOf(s.charAt(i)));
+            i++;
         }
         return sum;
     }
